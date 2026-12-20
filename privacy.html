@@ -10,20 +10,23 @@
 <header><div><a class="mark" href="/">p2pass</a></div></header>
 <main>
 <h1>p2pass extension privacy policy</h1>
-<p class="muted">Effective 10 December 2026.</p>
-<p>The p2pass extension fills logins from your p2pass vault into web pages. This policy covers the extension only.</p>
+<p class="muted">Effective 20 December 2026, for release 0.3.0.</p>
+<p>The p2pass extension fills logins from your p2pass vault into web pages, and offers to save the logins you use. This policy covers the extension only.</p>
 
 <h2>What it handles</h2>
 <ul>
 <li><strong>The address of the page you are on.</strong> It reads it when you click the p2pass button or press its shortcut, to find the logins for that site.</li>
 <li><strong>The user name and password of the login you choose.</strong> It receives them from the p2pass app on this computer and types them into the page.</li>
+<li><strong>The sign-in fields of secure (https) pages.</strong> It looks for them on these pages to show the p2pass icon in them.</li>
+<li><strong>The user name and password you submit.</strong> When you submit a form with a password on a secure (https) page, even if the sign-in then fails, it sends the user name, the password and the site's address (its origin, without the path) to the p2pass app on this computer. The app keeps them in memory, never on disk, for up to 5 minutes, until you save or dismiss them. Nothing is saved unless you confirm it in the p2pass app.</li>
+<li><strong>What you search for.</strong> It sends your search to the p2pass app on this computer, which answers with titles, user names and sites, never passwords.</li>
 </ul>
 
 <h2>What it does not do</h2>
 <ul>
 <li>It stores nothing: no passwords, no addresses, no history, no settings.</li>
-<li>It sends nothing to any server, ours or anyone else's. It talks only to the p2pass app on the same computer.</li>
-<li>It does not read pages you don't ask it to fill.</li>
+<li>It has no server of its own and sends nothing to anyone else's. It talks only to the p2pass app on the same computer. When you fill, the login goes to the page you chose.</li>
+<li>It reads nothing on a page beyond its sign-in fields and the password forms you submit, and only on secure (https) pages.</li>
 <li>It does not sell, share or use your data for anything else, including advertising.</li>
 </ul>
 
